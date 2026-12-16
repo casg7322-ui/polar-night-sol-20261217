@@ -18,6 +18,10 @@
 // Everything is causal (decisions use closes up to the current bar only),
 // deterministic, and self-contained: no network, clock, randomness or
 // environment reads, and nothing is written to disk.
+//
+// Parent review (17 Dec): dev grade +$94.01 / DD 1.96% / 22 trades vs
+// buy-and-hold -$869.34; parameters sit mid-plateau in neighbourhood
+// sweeps, so they are kept as built rather than re-tuned to the dev path.
 
 import { runBars, type OrderInput } from './vendor/makefun-bars.ts';
 
